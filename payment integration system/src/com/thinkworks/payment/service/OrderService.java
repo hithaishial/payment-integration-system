@@ -19,8 +19,9 @@ public class OrderService {
     public void placeOrder(Order[] orders){
 
         if (orders!=null){
+            System.out.println("orders placed: ");
             for(Order order: orders){
-                System.out.println("orders placed: " + order);
+                System.out.println("ID = " + order.getOrderId() + ", Name = " + order.getOrderName() + ", Time = " + order.getOrderedAt());
             }
         }
     }

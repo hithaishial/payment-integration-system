@@ -14,10 +14,14 @@ public class MainRunner {
         Payment payment1 = new Card();
         Payment payment2 = new UPI();
         payment.pay();
+//        payment1.pay();
+//        payment2.pay();
         Order order1 = new Order("hithaishi", "shdy88", LocalDateTime.now());
         Order order2 = new Order("hithaishi", "2183hf", LocalDateTime.now());
         OrderService orderService = new OrderService(payment);
         orderService.placeOrder(order1);
-
+        Order[] orders = {order1, order2};
+        orderService.placeOrder(order1);
+        orderService.placeOrder(orders);
     }
 }
